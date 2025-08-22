@@ -26,7 +26,7 @@ class CompileAll(
                 listOf(
                     stage.getBuildScanCustomValueParam(),
                     buildScanTagParam("CompileAll"),
-                    "-Porg.gradle.java.installations.auto-download=false",
+                    "-Dorg.gradle.java.installations.auto-download=false",
                 ).joinToString(" "),
         )
 

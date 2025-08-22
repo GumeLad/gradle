@@ -59,7 +59,7 @@ fun performanceTestCommandLine(
     "-PtestJavaVendor=$testJavaVendor",
     "-PautoDownloadAndroidStudio=true",
     "-PrunAndroidStudioInHeadlessMode=true",
-    "-Porg.gradle.java.installations.auto-download=false",
+    "-Dorg.gradle.java.installations.auto-download=false",
     os.javaInstallationLocations(arch),
 ) +
     listOf(

@@ -20,7 +20,7 @@ class CheckLinks(
             extraParameters =
                 listOf(
                     buildScanTagParam("CheckLinks"),
-                    "-Porg.gradle.java.installations.auto-download=false",
+                    "-Dorg.gradle.java.installations.auto-download=false",
                 ).joinToString(""),
         )
     })

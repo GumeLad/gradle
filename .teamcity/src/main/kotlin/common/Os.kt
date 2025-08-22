@@ -99,6 +99,6 @@ enum class Os(
                         DefaultJvm(JvmVersion.JAVA_25, JvmVendor.OPENJDK),
                     )
             }.joinToString(",") { javaHome(it, this, arch) }
-        return """"-Porg.gradle.java.installations.paths=$paths""""
+        return """"-Dorg.gradle.java.installations.paths=$paths""""
     }
 }

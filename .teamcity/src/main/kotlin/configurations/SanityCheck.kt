@@ -26,7 +26,7 @@ class SanityCheck(
                 listOf(
                     stage.getBuildScanCustomValueParam(),
                     buildScanTagParam("SanityCheck"),
-                    "-Porg.gradle.java.installations.auto-download=false",
+                    "-Dorg.gradle.java.installations.auto-download=false",
                 ).joinToString(" "),
         )
     }) {

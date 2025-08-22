@@ -23,7 +23,7 @@ class BuildDistributions(
                     stage.getBuildScanCustomValueParam(),
                     buildScanTagParam("BuildDistributions"),
                     "-PtestJavaVersion=${LINUX.buildJavaVersion.major}",
-                    "-Porg.gradle.java.installations.auto-download=false",
+                    "-Dorg.gradle.java.installations.auto-download=false",
                 ).joinToString(" "),
         )
 

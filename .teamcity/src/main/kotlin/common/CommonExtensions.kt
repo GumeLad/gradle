@@ -333,8 +333,8 @@ fun functionalTestParameters(
     listOf(
         "-PteamCityBuildId=%teamcity.build.id%",
         os.javaInstallationLocations(arch),
-        "-Porg.gradle.java.installations.auto-download=false",
-        "-Porg.gradle.java.installations.auto-detect=false",
+        "-Dorg.gradle.java.installations.auto-download=false",
+        "-Dorg.gradle.java.installations.auto-detect=false",
     )
 
 fun promotionBuildParameters(
