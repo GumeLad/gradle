@@ -4,6 +4,12 @@ import org.gradle.api.internal.FeaturePreviews
 import java.io.PrintWriter
 import java.io.Serializable
 
+include(":libs")
+
+
+include(":lib")
+
+
 pluginManagement {
     repositories {
         maven {
