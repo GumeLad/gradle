@@ -1,3 +1,6 @@
+buildscript {
+    val jdk by extra(javac)
+}
 plugins {
     id("gradlebuild.root-build")
 
@@ -7,7 +10,9 @@ plugins {
     id("gradlebuild.cleanup")                    // CI: Advanced cleanup after the build (like stopping daemons started by tests)
 
     id("gradlebuild.update-versions")            // Local development: Convenience tasks to update versions in this build: 'released-versions.json', 'agp-versions.properties', ...
-    id("gradlebuild.wrapper")                    // Local development: Convenience tasks to update the wrapper (like 'nightlyWrapper')
+    id("gradlebuild.wrapper")
+    id("com.android.library") version "8.12.1" apply false                    // Local development: Convenience tasks to update the wrapper (like 'nightlyWrapper')
 }
+val jdk by extra(javac)
 
 description = "Adaptable, fast automation for all"
